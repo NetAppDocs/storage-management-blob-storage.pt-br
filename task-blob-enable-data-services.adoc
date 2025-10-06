@@ -1,0 +1,43 @@
+---
+sidebar: sidebar 
+permalink: task-blob-enable-data-services.html 
+keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
+summary: Depois de descobrir contas de armazenamento de Blobs do Azure no BlueXP, você pode usar os serviços de dados do NetApp para backup, divisão em camadas e sincronização de dados. 
+---
+= Use serviços de dados NetApp com armazenamento de Blobs do Azure
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Depois de descobrir contas de armazenamento de Blobs do Azure no Console do NetApp , você pode usar os serviços de dados do NetApp para backup, divisão em camadas e sincronização de dados.
+
+* Use o * NetApp Backup and Recovery* para fazer backup de dados dos seus sistemas ONTAP locais e Cloud Volumes ONTAP para o armazenamento de Blobs do Azure.
++
+Para começar, navegue até a página Sistemas.  Arraste e solte um sistema ONTAP local ou Cloud Volumes ONTAP no seu sistema de Armazenamento de Blobs do Azure.
+
++
+https://docs.netapp.com/us-en/bluexp-backup-recovery/concept-ontap-backup-to-cloud.html["Saiba mais sobre como fazer backup de dados ONTAP no armazenamento de Blobs do Azure"^] .
+
+* Use o * NetApp Cloud Tiering* para hierarquizar dados inativos de clusters ONTAP locais para o armazenamento de Blobs do Azure.
++
+Para começar, navegue até a página Sistemas.  Arraste e solte um sistema ONTAP local no seu sistema de Armazenamento de Blobs do Azure.
+
++
+https://docs.netapp.com/us-en/bluexp-tiering/task-tiering-onprem-azure.html["Saiba mais sobre como hierarquizar dados ONTAP no armazenamento de Blobs do Azure"^] .
+
+* Use * NetApp Copy and Sync* para sincronizar dados de ou para contas de armazenamento de Blobs do Azure.
++
+Para começar, navegue até a página Sistemas.  Arraste e solte o sistema de origem no sistema de destino.  Seu sistema de Armazenamento de Blobs do Azure pode ser a origem ou o destino.
+
++
+Você também pode selecionar seu sistema de Armazenamento de Blobs do Azure e então *Copiar e Sincronizar* no painel Serviços para sincronizar dados de ou para contas de armazenamento de Blobs do Azure.
+
++
+https://docs.netapp.com/us-en/bluexp-copy-sync/concept-cloud-sync.html["Saiba mais sobre Copiar e Sincronizar"^] .
+
+

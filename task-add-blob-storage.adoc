@@ -1,0 +1,103 @@
+---
+sidebar: sidebar 
+permalink: task-add-blob-storage.html 
+keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, add storage accounts, netapp console, system 
+summary: Depois que seu sistema de Armazenamento de Blobs do Azure estiver disponível na página de sistemas do Console do NetApp , você poderá adicionar contas de armazenamento adicionais diretamente do Console. 
+---
+= Adicionar contas de armazenamento de Blobs do Azure no Console do NetApp
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Depois que seu sistema de Armazenamento de Blobs do Azure estiver disponível na página de sistemas do Console do NetApp , você poderá adicionar contas de armazenamento adicionais diretamente do Console.
+
+.Passos
+. Na página Sistemas, selecione o sistema Azure Blob Storage para visualizar sua página de visão geral.
+. Selecione *Adicionar conta de armazenamento*.
++
+image:screenshot-add-blob-storage-button.png["Uma captura de tela que mostra os detalhes de um sistema de Armazenamento de Blobs do Azure e o botão Adicionar conta de armazenamento."]
+
++
+A página _Adicionar conta de armazenamento_ é exibida.
+
++
+image:screenshot-add-blob-storage.png["Uma captura de tela mostrando a página Adicionar conta de armazenamento para que você possa criar suas próprias contas de armazenamento de Blobs do Azure."]
+
+. Insira as informações necessárias na seção _Detalhes do projeto_.
++
+[cols="25,75"]
+|===
+| Campo | Descrição 
+
+
+| Subscrição | Selecione a assinatura do Azure para a nova conta de armazenamento. 
+
+
+| Grupo de recursos  a| 
+Selecione um grupo de recursos existente para esta conta de armazenamento.
+
+https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage-resource-groups-portal["Saiba mais sobre grupos de recursos"^] .
+
+|===
+. Na seção _Detalhes da instância_, insira o nome da conta de armazenamento e selecione uma região (ou regiões) para a conta de armazenamento ser criada.
++
+[cols="25,75"]
+|===
+| Campo | Descrição 
+
+
+| Nome da conta de armazenamento | Digite o nome que você deseja usar para a conta de armazenamento.  O nome deve ter entre 3 e 24 caracteres e pode conter apenas números e letras minúsculas. 
+
+
+| Região Azure  a| 
+Selecione uma região da lista onde a conta de armazenamento será criada.
+
+Selecione a região apropriada para sua conta de armazenamento. https://learn.microsoft.com/en-us/azure/availability-zones/az-overview["Consulte a documentação da Microsoft para obter informações sobre regiões e zonas de disponibilidade do Azure"^] .
+
+Nem todas as regiões são suportadas para todos os tipos de contas de armazenamento ou configurações de redundância. https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy["Consulte a documentação da Microsoft para obter informações sobre redundância do Armazenamento do Azure"^] .
+
+Além disso, a escolha da região pode ter impacto no faturamento. https://learn.microsoft.com/en-us/azure/storage/common/storage-account-overview#storage-account-billing["Consulte a documentação da Microsoft para obter informações sobre a cobrança da conta do Armazenamento do Azure"^] .
+
+
+
+| Tipo de desempenho  a| 
+Selecione se deseja usar o armazenamento de desempenho *Padrão* ou *Premium*. https://learn.microsoft.com/en-us/azure/storage/common/storage-account-overview#types-of-storage-accounts["Consulte a documentação da Microsoft para obter informações sobre os tipos de contas de armazenamento"^] .
+
+** O desempenho _padrão_ é usado para contas de armazenamento v2 de uso geral.  Esse tipo de conta é recomendado para a maioria dos cenários.
+** O desempenho _Premium_ é usado para cenários que exigem baixa latência.  Há três tipos de contas de armazenamento premium disponíveis: blobs de blocos, compartilhamentos de arquivos e blobs de páginas.
+
+
+|===
+. Na seção _Tags_, você pode inserir até 10 pares de chave/valor de tags para agrupar seus recursos.
++
+Tags são metadados que você pode usar para agrupar recursos para identificar aplicativos, ambientes, regiões, provedores de nuvem e muito mais. Você pode adicionar tags a uma conta de armazenamento para que elas sejam aplicadas aos objetos quando eles forem adicionados à conta de armazenamento.
+
++
+As tags são desabilitadas por padrão em novas contas de armazenamento criadas pelo Console. https://learn.microsoft.com/en-us/azure/storage/blobs/storage-manage-find-blobs["Saiba mais sobre marcação"^] .
+
+. Na seção _Criptografia_, escolha o tipo de criptografia de dados que você deseja usar para proteger o acesso aos dados na conta de armazenamento.
++
+[cols="25,75"]
+|===
+| Tipo de criptografia de dados | Descrição 
+
+
+| Chaves gerenciadas pela Microsoft | Por padrão, chaves de criptografia gerenciadas pela Microsoft são usadas para criptografar seus dados. 
+
+
+| Chaves gerenciadas pelo cliente  a| 
+Você pode usar suas próprias chaves gerenciadas pelo cliente para criptografia de dados em vez de usar as chaves de criptografia padrão gerenciadas pela Microsoft.  Se você planeja usar suas próprias chaves gerenciadas pelo cliente, será necessário criá-las já para poder selecionar o Key Vault e as Chaves nesta página.
+
+As chaves podem estar na mesma assinatura da conta de armazenamento ou você pode selecionar uma assinatura diferente.
+
+|===
++
+Consulte a documentação do Microsoft Azure para https://learn.microsoft.com/en-us/azure/storage/common/storage-service-encryption["mais informações sobre chaves gerenciadas pela Microsoft"^] , e https://learn.microsoft.com/en-us/azure/storage/common/customer-managed-keys-overview["mais informações sobre chaves gerenciadas pelo cliente"^] .
+
+. Selecione *Adicionar* para criar o bucket.
+

@@ -1,0 +1,33 @@
+---
+indexpage:
+  title: Documentação do armazenamento de Blobs do Azure
+  summary: Comece a usar o armazenamento de Blobs do Azure com o NetApp Console.
+  keywords: bluexp, documentation, storage, storage management, azure blob, netapp
+    console
+  lead: Comece a usar o armazenamento de Blobs do Azure com o NetApp Console.
+  tiles:
+  - title: Começar
+    links:
+    - title: Visualize suas contas de armazenamento de Blobs do Azure
+      url: task-view-azure-blob-storage.html
+  - title: Gerenciar contas de armazenamento de Blobs do Azure
+    links:
+    - title: Adicionar contas de armazenamento de Blobs
+      url: task-add-blob-storage.html
+    - title: Alterar as configurações da conta de armazenamento
+      url: task-change-blob-storage-settings.html
+    - title: Use serviços de dados NetApp com armazenamento de Blobs do Azure
+      url: task-blob-enable-data-services.html
+  - title: Mais informações
+    links:
+    - title: Documentação de armazenamento de Blobs do Azure para gerenciamento fora
+        do Console
+      url: https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
+  - title: Blogs e comunidade
+    links:
+    - title: Console NetApp
+      url: https://www.netapp.com/console
+    - title: Serviços de dados NetApp
+      url: https://www.netapp.com/data-services/
+    - title: Comunidade NetApp
+      url: https://community.netapp.com/

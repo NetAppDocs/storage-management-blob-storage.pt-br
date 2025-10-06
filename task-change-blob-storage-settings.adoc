@@ -1,0 +1,86 @@
+---
+sidebar: sidebar 
+permalink: task-change-blob-storage-settings.html 
+keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
+summary: Quando seu sistema de Armazenamento de Blobs do Azure estiver disponível na página Sistemas, você poderá alterar algumas propriedades da conta de armazenamento diretamente do Console do NetApp . 
+---
+= Alterar as configurações da conta de armazenamento do Azure Blob no Console do NetApp
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Quando seu sistema de Armazenamento de Blobs do Azure estiver disponível na página Sistemas, você poderá alterar algumas propriedades da conta de armazenamento diretamente do Console do NetApp .
+
+Observe que você não pode alterar o nome da conta de armazenamento, a região do Azure ou o tipo de desempenho do armazenamento.
+
+As propriedades da conta de armazenamento que você pode alterar incluem:
+
+* A assinatura e o grupo de recursos para a conta de armazenamento.
+* Adicione, altere ou remova tags para os objetos adicionados à conta de armazenamento.
+* Se novos objetos adicionados à conta de armazenamento são criptografados ou não e a opção usada para criptografia.
+
+
+Você pode alterar essas configurações da conta de armazenamento diretamente do Console selecionandoimage:button-horizontal-more.gif["o botão de três pontos a mais"] para uma conta de armazenamento.
+
+image:screenshot-edit-azure-blob-storage.png["Uma captura de tela mostrando como editar propriedades da conta de armazenamento no Console."]
+
+
+
+== Alterar os detalhes do projeto
+
+Na seção _Detalhes do projeto_, você pode alterar a assinatura e o grupo de recursos da conta de armazenamento.
+
+[cols="25,75"]
+|===
+| Campo | Descrição 
+
+
+| Subscrição | Selecione uma assinatura diferente do Azure para a conta de armazenamento. 
+
+
+| Grupo de recursos  a| 
+Selecione um grupo de recursos diferente para a conta de armazenamento.
+
+https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage-resource-groups-portal["Saiba mais sobre grupos de recursos"^] .
+
+|===
+Selecione *Salvar* para salvar as alterações na conta de armazenamento.
+
+
+
+== Adicionar ou alterar tags para objetos na conta de armazenamento
+
+Na seção _Tags_, você pode adicionar até 10 pares de chave/valor de tags ou pode alterar ou excluir um par de chave/valor de tags.  As tags são aplicadas aos objetos quando eles são adicionados à conta de armazenamento.  Se você quiser adicionar mais tags, selecione *Adicionar nova tag*.
+
+https://learn.microsoft.com/en-us/azure/storage/blobs/storage-manage-find-blobs["Saiba mais sobre marcação na documentação da Microsoft"^] .
+
+Selecione *Salvar* para salvar as alterações na conta de armazenamento.
+
+
+
+== Alterar a configuração de criptografia
+
+Na seção _Criptografia_, você pode alterar o tipo de criptografia de dados que deseja usar para proteger o acesso aos dados em suas contas de armazenamento.
+
+[cols="25,75"]
+|===
+| Tipo de criptografia de dados | Descrição 
+
+
+| Chaves gerenciadas pela Microsoft | Por padrão, chaves de criptografia gerenciadas pela Microsoft são usadas para criptografar seus dados. 
+
+
+| Chaves gerenciadas pelo cliente  a| 
+Você pode usar suas próprias chaves gerenciadas pelo cliente para criptografia de dados em vez de usar as chaves de criptografia padrão gerenciadas pela Microsoft.  Se você planeja usar suas próprias chaves gerenciadas pelo cliente, será necessário criá-las já para poder selecionar o Key Vault e as Chaves nesta página.
+
+As chaves podem estar na mesma assinatura da conta de armazenamento ou você pode selecionar uma assinatura diferente.
+
+|===
+Consulte a documentação do Microsoft Azure para https://learn.microsoft.com/en-us/azure/storage/common/storage-service-encryption["mais informações sobre chaves gerenciadas pela Microsoft"^] , e https://learn.microsoft.com/en-us/azure/storage/common/customer-managed-keys-overview["mais informações sobre chaves gerenciadas pelo cliente"^] .
+
+Selecione *Salvar* para salvar as alterações na conta de armazenamento.
