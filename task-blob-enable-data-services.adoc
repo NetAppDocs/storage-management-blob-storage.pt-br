@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-blob-enable-data-services.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
-summary: Depois de descobrir contas de armazenamento de Blobs do Azure no Console do NetApp , você pode usar os serviços de dados do NetApp para backup, divisão em camadas e sincronização de dados. 
+summary: Depois de descobrir contas de armazenamento de Blobs do Azure no NetApp Console, você pode usar os serviços de dados do NetApp para backup, divisão em camadas e sincronização de dados. 
 ---
 = Use serviços de dados NetApp com armazenamento de Blobs do Azure
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: Depois de descobrir contas de armazenamento de Blobs do Azure no Consol
 
 
 [role="lead"]
-Depois de descobrir contas de armazenamento de Blobs do Azure no Console do NetApp , você pode usar os serviços de dados do NetApp para backup, divisão em camadas e sincronização de dados.
+Depois de descobrir contas de armazenamento de Blobs do Azure no NetApp Console, você pode usar os serviços de dados do NetApp para backup, divisão em camadas e sincronização de dados.
 
 * Use o * NetApp Backup and Recovery* para fazer backup de dados dos seus sistemas ONTAP locais e Cloud Volumes ONTAP para o armazenamento de Blobs do Azure.
 +

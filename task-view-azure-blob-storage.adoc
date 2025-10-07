@@ -27,7 +27,7 @@ Você deverá ver automaticamente um sistema de Armazenamento de Blobs do Azure 
 +
 image:screenshot-azure-blob-we.png["Uma captura de tela de um sistema de Armazenamento de Blobs do Azure."]
 
-. Selecione o sistema. Se você deseja habilitar os serviços de dados do NetApp com seu armazenamento de Blobs do Azure, selecione uma ação no painel direito
+. Selecione o sistema.  Se você deseja habilitar os serviços de dados do NetApp com seu armazenamento de Blobs do Azure, selecione uma ação no painel direito
 +
 link:task-blob-enable-data-services.html["Veja quais serviços de dados estão disponíveis e aprenda a usá-los com suas contas do Azure Blob Storage"] .
 

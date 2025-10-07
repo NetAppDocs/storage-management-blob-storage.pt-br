@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-add-blob-storage.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, add storage accounts, netapp console, system 
-summary: Depois que seu sistema de Armazenamento de Blobs do Azure estiver disponível na página de sistemas do Console do NetApp , você poderá adicionar contas de armazenamento adicionais diretamente do Console. 
+summary: Depois que seu sistema de Armazenamento de Blobs do Azure estiver disponível na página de sistemas do NetApp Console , você poderá adicionar contas de armazenamento adicionais diretamente do Console. 
 ---
-= Adicionar contas de armazenamento de Blobs do Azure no Console do NetApp
+= Adicionar contas de armazenamento de Blobs do Azure no NetApp Console
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: Depois que seu sistema de Armazenamento de Blobs do Azure estiver dispo
 
 
 [role="lead"]
-Depois que seu sistema de Armazenamento de Blobs do Azure estiver disponível na página de sistemas do Console do NetApp , você poderá adicionar contas de armazenamento adicionais diretamente do Console.
+Depois que seu sistema de Armazenamento de Blobs do Azure estiver disponível na página de sistemas do NetApp Console , você poderá adicionar contas de armazenamento adicionais diretamente do Console.
 
 .Passos
 . Na página Sistemas, selecione o sistema Azure Blob Storage para visualizar sua página de visão geral.
@@ -75,7 +75,7 @@ Selecione se deseja usar o armazenamento de desempenho *Padrão* ou *Premium*. h
 |===
 . Na seção _Tags_, você pode inserir até 10 pares de chave/valor de tags para agrupar seus recursos.
 +
-Tags são metadados que você pode usar para agrupar recursos para identificar aplicativos, ambientes, regiões, provedores de nuvem e muito mais. Você pode adicionar tags a uma conta de armazenamento para que elas sejam aplicadas aos objetos quando eles forem adicionados à conta de armazenamento.
+Tags são metadados que você pode usar para agrupar recursos para identificar aplicativos, ambientes, regiões, provedores de nuvem e muito mais.  Você pode adicionar tags a uma conta de armazenamento para que elas sejam aplicadas aos objetos quando eles forem adicionados à conta de armazenamento.
 
 +
 As tags são desabilitadas por padrão em novas contas de armazenamento criadas pelo Console. https://learn.microsoft.com/en-us/azure/storage/blobs/storage-manage-find-blobs["Saiba mais sobre marcação"^] .

@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-change-blob-storage-settings.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
-summary: Quando seu sistema de Armazenamento de Blobs do Azure estiver disponível na página Sistemas, você poderá alterar algumas propriedades da conta de armazenamento diretamente do Console do NetApp . 
+summary: Depois que seu sistema de Armazenamento de Blobs do Azure estiver disponível na página Sistemas, você poderá alterar algumas propriedades da conta de armazenamento diretamente do NetApp Console. 
 ---
-= Alterar as configurações da conta de armazenamento do Azure Blob no Console do NetApp
+= Alterar as configurações da conta de armazenamento do Azure Blob no NetApp Console
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: Quando seu sistema de Armazenamento de Blobs do Azure estiver disponív
 
 
 [role="lead"]
-Quando seu sistema de Armazenamento de Blobs do Azure estiver disponível na página Sistemas, você poderá alterar algumas propriedades da conta de armazenamento diretamente do Console do NetApp .
+Depois que seu sistema de Armazenamento de Blobs do Azure estiver disponível na página Sistemas, você poderá alterar algumas propriedades da conta de armazenamento diretamente do NetApp Console.
 
 Observe que você não pode alterar o nome da conta de armazenamento, a região do Azure ou o tipo de desempenho do armazenamento.
 
