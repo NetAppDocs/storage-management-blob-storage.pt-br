@@ -19,7 +19,7 @@ Depois de instalar um agente do Console no Azure, o NetApp Console pode descobri
 Você pode ver detalhes sobre suas contas de armazenamento do Azure, incluindo localização, grupo de recursos, capacidade usada e muito mais.  Essas contas podem ser usadas como destinos para operações do NetApp Backup and Recovery, NetApp Copy and Sync e NetApp Cloud Tiering.
 
 .Passos
-. https://docs.netapp.com/us-en/bluexp-setup-admin/task-quick-start-connector-azure.html["Instalar um agente de console"^]na conta do Azure onde você deseja visualizar suas contas de armazenamento de Blobs do Azure.
+. https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["Instalar um agente de console"^]na conta do Azure onde você deseja visualizar suas contas de armazenamento de Blobs do Azure.
 . No menu de navegação, selecione *Armazenamento > Sistemas*.
 +
 Você deverá ver automaticamente um sistema de Armazenamento de Blobs do Azure logo depois.

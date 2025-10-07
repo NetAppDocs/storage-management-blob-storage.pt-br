@@ -28,7 +28,7 @@ O BlueXP foi renomeado e redesenhado para refletir melhor seu papel no gerenciam
 
 O NetApp Console fornece gerenciamento centralizado de serviços de armazenamento e dados em ambientes locais e na nuvem em nível empresarial, fornecendo insights em tempo real, fluxos de trabalho mais rápidos e administração simplificada.
 
-Para obter detalhes sobre o que mudou, consulte o https://docs.netapp.com/us-en/bluexp-relnotes/index.html["Notas de versão do NetApp Console"] .
+Para obter detalhes sobre o que mudou, consulte o https://docs.netapp.com/us-en/console-relnotes/index.html["Notas de versão do NetApp Console"] .
 
 
 
@@ -38,4 +38,4 @@ Para obter detalhes sobre o que mudou, consulte o https://docs.netapp.com/us-en/
 
 === Capacidade de adicionar novas contas de armazenamento do BlueXP
 
-Já faz algum tempo que você consegue visualizar o Azure Blob Storage no BlueXP Canvas.  Agora você pode adicionar novas contas de armazenamento e alterar propriedades de contas de armazenamento existentes diretamente do BlueXP. xref:../task-add-blob-storage.html[Aprenda como adicionar novas contas de armazenamento de Blobs do Azure] .
+Já faz algum tempo que você consegue visualizar o Azure Blob Storage no BlueXP Canvas. Agora você pode adicionar novas contas de armazenamento e alterar propriedades de contas de armazenamento existentes diretamente do BlueXP. link:https://docs.netapp.com/us-en/storage-management-blob-storage/["Aprenda como adicionar novas contas de armazenamento de Blobs do Azure"^] .
