@@ -4,6 +4,7 @@
 
 
 
+[[ability-to-add-new-storage-accounts-from-bluexp]]
 === Capacidade de adicionar novas contas de armazenamento do BlueXP
 
 Já faz algum tempo que você consegue visualizar o Azure Blob Storage no BlueXP Canvas.  Agora você pode adicionar novas contas de armazenamento e alterar propriedades de contas de armazenamento existentes diretamente do BlueXP. link:https://docs.netapp.com/us-en/storage-management-blob-storage/["Aprenda como adicionar novas contas de armazenamento de Blobs do Azure"^] .

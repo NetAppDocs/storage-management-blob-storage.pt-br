@@ -31,6 +31,7 @@ image:screenshot-edit-azure-blob-storage.png["Uma captura de tela mostrando como
 
 
 
+[[change-the-project-details]]
 == Alterar os detalhes do projeto
 
 Na seção _Detalhes do projeto_, você pode alterar a assinatura e o grupo de recursos da conta de armazenamento.
@@ -53,6 +54,7 @@ Selecione *Salvar* para salvar as alterações na conta de armazenamento.
 
 
 
+[[add-or-change-tags-for-objects-in-the-storage-account]]
 == Adicionar ou alterar tags para objetos na conta de armazenamento
 
 Na seção _Tags_, você pode adicionar até 10 pares de chave/valor de tags ou pode alterar ou excluir um par de chave/valor de tags.  As tags são aplicadas aos objetos quando eles são adicionados à conta de armazenamento.  Se você quiser adicionar mais tags, selecione *Adicionar nova tag*.
@@ -63,6 +65,7 @@ Selecione *Salvar* para salvar as alterações na conta de armazenamento.
 
 
 
+[[change-the-encryption-setting]]
 == Alterar a configuração de criptografia
 
 Na seção _Criptografia_, você pode alterar o tipo de criptografia de dados que deseja usar para proteger o acesso aos dados em suas contas de armazenamento.
